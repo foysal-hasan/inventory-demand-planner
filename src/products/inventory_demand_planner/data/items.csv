@@ -1,0 +1,19 @@
+sku,name,supplier,unit_cost,price,on_hand,on_order,pack_size,min_order_qty
+CAN-01,Beeswax Candle,Northlight Goods,4.2,11,33,0,12,0
+CAN-02,Winter Spice Candle,Northlight Goods,5.1,14,77,0,12,0
+SOA-01,Oat Soap Bar,Northlight Goods,1.9,6,257,0,24,0
+SOA-02,Charcoal Soap Bar,Northlight Goods,2.1,6.5,10,24,24,0
+DIF-01,Reed Diffuser,Northlight Goods,8.5,24,43,0,6,0
+DIF-02,Travel Diffuser,Northlight Goods,9.4,26,7,0,6,6
+MUG-01,Speckled Mug,Okafor Ceramics,6,18,40,0,6,12
+MUG-02,Espresso Cup Pair,Okafor Ceramics,7.5,22,19,0,4,8
+BWL-01,Serving Bowl,Okafor Ceramics,14,39,180,0,2,0
+VAS-01,Bud Vase,Okafor Ceramics,5.5,17,36,0,6,0
+PLT-01,Dinner Plate,Okafor Ceramics,8,21,0,0,8,16
+PLT-02,Side Plate,Okafor Ceramics,6,15,137,0,8,16
+TEA-01,Linen Tea Towel,Tessera Textiles,4.8,14,150,0,10,0
+THR-01,Wool Throw,Tessera Textiles,38,95,21,4,1,0
+NAP-01,Napkin Set,Tessera Textiles,9,26,80,0,5,0
+RUN-01,Table Runner,Tessera Textiles,11,30,30,0,5,0
+APR-01,Canvas Apron,Tessera Textiles,13,34,19,0,4,0
+CUS-01,Cushion Cover,Tessera Textiles,10,27,63,0,5,0
